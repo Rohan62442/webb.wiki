@@ -4,3 +4,4 @@
   1. [Installation] (https://github.com/Rohan62442/Webb/wiki/Installing-Web-Applications)
   2. [Removal] (https://github.com/Rohan62442/Webb/wiki/Removing-Web-Applications)
 4. [List Web Applications] (https://github.com/Rohan62442/Webb/wiki/Listing-Web-Applications)
+5. [Frequently Asked Questions] (https://github.com/Rohan62442/Webb/wiki/Frequently-Asked-Questions)
