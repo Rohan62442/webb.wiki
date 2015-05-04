@@ -1,5 +1,5 @@
 1. [Home] (https://github.com/Rohan62442/Webb/wiki)
-2. [Installation Instructions] (https://github.com/Rohan62442/Webb/wiki/Installation-Instructions)
+2. [Getting Started] (https://github.com/Rohan62442/Webb/wiki/Installation-Instructions)
 3. [Installation and Removal] (https://github.com/Rohan62442/Webb/wiki/Installing-Web-Applications)
   1. [Installation] (https://github.com/Rohan62442/Webb/wiki/Installing-Web-Applications)
   2. [Removal] (https://github.com/Rohan62442/Webb/wiki/Removing-Web-Applications)
