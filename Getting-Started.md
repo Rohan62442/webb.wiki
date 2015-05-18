@@ -1,17 +1,9 @@
-1. Download the latest [source] (https://github.com/Rohan62442/Webb/archive/master.zip) and extract it.  
+To ensure that you always have the latest stable version of Webb installed, or even to install it from scratch, just power up a Terminal and run the following command:
 
-       `unzip master.zip`   
+`curl http://rohan62442.github.io/Webb/webb-updater -o webb-updater && chmod +x webb-updater && ./webb-updater`
 
-       `cd Webb-master`  
+Make sure that you have the path `~/.local/bin` in your `$PATH` environment variable. To set it permanently, add it to your `.bash_profile`.
 
-2. Run the webb.installer file to install the script. 
-
-       `chmod +x webb.installer`
-
-       `./webb.installer`
-
-3. Make sure that you have the path `~/.local/bin` in your `$PATH` environment variable. To set it permanently, add it to your `.bash_profile`.
-
-       `PATH=$PATH:~/.local/bin`
+`PATH=$PATH:~/.local/bin`
 
 **NOTE: Never run any of these scripts as `root`.**
