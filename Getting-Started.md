@@ -1,9 +1,5 @@
-To ensure that you always have the latest stable version of Webb installed, or even to install it from scratch, just power up a Terminal and run the following command:
+`Webb` is now available on [Copr] (https://copr.fedoraproject.org/coprs/rohan62442/webb/) for Fedora. To install, run the following commands:
 
-`curl http://rohan62442.github.io/Webb/webb-updater -o webb-updater && chmod +x webb-updater && ./webb-updater`
+`dnf copr enable rohan62442/webb && dnf -y install webb `
 
-Make sure that you have the path `~/.local/bin` in your `$PATH` environment variable. To set it permanently, add it to your `.bash_profile`.
-
-`PATH=$PATH:~/.local/bin`
-
-**NOTE: Never run any of these scripts as `root`.**
+**NOTE: You may need to run these commands as `root`.**
